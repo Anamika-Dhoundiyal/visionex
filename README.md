@@ -9,7 +9,6 @@ Short project summary for resume:
 Quick start:
 
 1. Install dependencies: `npm install` (run in `backend` and `frontend`)
-2. Start frontend: `npm run dev` (from `frontend`)
-3. Start backend: `node server.js` (from `backend`)
+2. Start frontend: `npm start` (from `frontend`)
+3. Start backend: `npm start` (from `backend`)
 
-This README is intentionally short for inclusion on a CV or portfolio.
